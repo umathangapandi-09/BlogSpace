@@ -1,0 +1,834 @@
+Dec 17, 2026 11:39:51 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:43:37 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:43:47 AM DBOperations.PostDAO getPrivatePosts
+INFO: Viewed Private posts
+Dec 17, 2026 12:01:30 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 12:01:46 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 12:01:52 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 12:24:16 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 12:24:22 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 12:24:26 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:24:31 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:24:31 PM DBOperations.UsersDAO switchPlan
+INFO: User Plan changed
+Dec 17, 2026 12:24:37 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:24:59 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:25:11 PM DBOperations.PostDAO createPosts
+INFO: Post created Successfully by user#21
+Dec 17, 2026 12:25:16 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 12:25:45 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 12:25:56 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 12:26:41 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:26:41 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:26:54 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 12:28:33 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 12:28:44 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 12:28:46 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:29:23 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 12:38:36 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 12:38:45 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 12:38:53 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:38:59 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 12:38:59 PM DBOperations.UsersDAO switchPlan
+INFO: User Plan changed
+Dec 17, 2026 12:39:05 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 12:39:20 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 12:40:03 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 12:40:10 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 12:40:16 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 1:05:38 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 1:05:48 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 1:06:19 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 1:06:26 PM DBOperations.PostDAO getPrivatePosts
+INFO: Viewed Private posts
+Dec 17, 2026 1:06:33 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 1:06:33 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 1:06:33 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 1:06:41 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 1:06:45 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 1:06:58 PM Operations.Main main
+INFO: User#22 Logged In!
+Dec 17, 2026 1:07:08 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#22
+Dec 17, 2026 1:07:25 PM Operations.Main main
+INFO: User#22 Logged out Successfully!
+Dec 17, 2026 1:07:27 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 1:08:01 PM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 17, 2026 1:08:12 PM Operations.Main main
+INFO: User#25 Logged In!
+Dec 17, 2026 1:08:21 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#25
+Dec 17, 2026 1:09:45 PM Operations.Main main
+INFO: User#25 Logged out Successfully!
+Dec 17, 2026 1:48:09 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 1:48:18 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 1:48:28 PM DBOperations.PostDAO viewFollowing
+WARNING: No following detected
+Dec 17, 2026 1:48:30 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 1:48:30 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 1:48:30 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 1:48:50 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 1:49:45 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 1:50:52 PM Operations.Main main
+INFO: User#26 Logged In!
+Dec 17, 2026 1:50:57 PM DBOperations.PostDAO viewMyPosts
+INFO: User#26 viewed their posts
+Dec 17, 2026 1:51:44 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#26
+Dec 17, 2026 2:01:55 PM Operations.Main main
+INFO: User#26 Logged out Successfully!
+Dec 17, 2026 2:20:01 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:21:39 PM Operations.Main main
+INFO: User#22 Logged In!
+Dec 17, 2026 2:21:47 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#22
+Dec 17, 2026 2:22:09 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:22:40 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:23:29 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 2:23:34 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:25:41 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:25:50 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:25:59 PM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 17, 2026 2:26:03 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 2:26:40 PM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 17, 2026 2:27:00 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 2:27:00 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 2:27:24 PM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 17, 2026 2:27:56 PM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 17, 2026 2:28:13 PM Operations.Main main
+INFO: User#27 Logged In!
+Dec 17, 2026 2:29:17 PM DBOperations.PostDAO newToPrevious
+INFO: Post is seen from new to previous
+Dec 17, 2026 2:30:15 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#27
+Dec 17, 2026 2:30:52 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 2:31:05 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 17, 2026 2:32:29 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#27
+Dec 17, 2026 2:33:14 PM DBOperations.PostDAO viewMyPosts
+INFO: User#27 viewed their posts
+Dec 17, 2026 2:33:14 PM DBOperations.PostDAO postDetailView
+WARNING: No blogs available!
+Dec 17, 2026 2:33:42 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 2:34:38 PM DBOperations.PostDAO createPosts
+INFO: Post created Successfully by user#27
+Dec 17, 2026 2:34:44 PM DBOperations.PostDAO viewMyPosts
+INFO: User#27 viewed their posts
+Dec 17, 2026 2:35:15 PM DBOperations.PostDAO editPostByContent
+INFO: Post#24is edited by the user#27
+Dec 17, 2026 2:36:34 PM DBOperations.PostDAO viewMyPosts
+INFO: User#27 viewed their posts
+Dec 17, 2026 2:36:56 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#27
+Dec 17, 2026 2:37:06 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#24 is liked by the user#27
+Dec 17, 2026 2:37:14 PM DBOperations.PostDAO viewMyPosts
+INFO: User#27 viewed their posts
+Dec 17, 2026 2:57:03 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:58:16 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:58:54 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 2:58:57 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 3:03:45 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:04:06 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:07:58 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:08:01 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 3:08:17 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:08:31 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 3:08:31 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 3:08:40 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 3:09:19 PM Operations.Main main
+INFO: User#28 Logged out Successfully!
+Dec 17, 2026 3:12:42 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:14:45 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 3:14:47 PM DBOperations.PostDAO viewMyPosts
+INFO: User#28 viewed their posts
+Dec 17, 2026 3:14:47 PM DBOperations.PostDAO postDetailView
+WARNING: No blogs available!
+Dec 17, 2026 3:29:51 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:30:02 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 3:30:05 PM DBOperations.PostDAO viewMyPosts
+INFO: User#28 viewed their posts
+Dec 17, 2026 3:30:05 PM DBOperations.PostDAO postDetailView
+WARNING: No blogs available!
+Dec 17, 2026 3:32:57 PM Operations.Main main
+INFO: User#28 Logged out Successfully!
+Dec 17, 2026 3:34:36 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:34:44 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:36:50 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:37:24 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:38:03 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:42:35 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:42:39 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 3:44:49 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:44:53 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 3:45:04 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 3:45:08 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 3:45:08 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 3:45:08 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 17, 2026 3:45:10 PM DBOperations.PostDAO viewFollowing
+WARNING: No following detected
+Dec 17, 2026 3:45:45 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 3:46:01 PM DBOperations.PostDAO createPosts
+INFO: Post created Successfully by user#21
+Dec 17, 2026 3:46:04 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 3:47:15 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 3:47:37 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 3:47:46 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:47:48 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 3:47:58 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 3:48:06 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 3:48:10 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 3:48:28 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 3:51:55 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:51:57 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 3:52:12 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:52:20 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 3:52:23 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 3:52:25 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 3:52:48 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 3:52:54 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 3:52:57 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 3:52:58 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 3:53:19 PM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 17, 2026 3:53:19 PM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 17, 2026 3:53:26 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 3:53:29 PM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 17, 2026 3:53:29 PM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 17, 2026 3:53:36 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 4:00:10 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 4:00:19 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 4:00:36 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 4:01:18 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 4:02:33 PM DBOperations.PostDAO createPosts
+INFO: Post created Successfully by user#28
+Dec 17, 2026 4:02:41 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 4:04:21 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 4:04:32 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 4:04:33 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 4:05:00 PM DBOperations.PostDAO createPosts
+INFO: Post created Successfully by user#28
+Dec 17, 2026 4:05:03 PM DBOperations.PostDAO viewMyPosts
+INFO: User#28 viewed their posts
+Dec 17, 2026 4:05:15 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 17, 2026 4:09:26 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 4:09:37 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 4:10:27 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 4:10:37 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 4:11:08 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 4:11:18 PM Operations.Main main
+INFO: User#28 Logged In!
+Dec 17, 2026 4:11:20 PM DBOperations.PostDAO viewMyPosts
+INFO: User#28 viewed their posts
+Dec 17, 2026 4:11:29 PM DBOperations.PostDAO editPostByTitle
+INFO: Post#26is edited by the user#28
+Dec 17, 2026 4:11:29 PM DBOperations.PostDAO viewMyPosts
+INFO: User#28 viewed their posts
+Dec 17, 2026 4:11:45 PM DBOperations.PostDAO editPostByTitle
+INFO: Post#26is edited by the user#28
+Dec 17, 2026 4:11:45 PM DBOperations.PostDAO viewMyPosts
+INFO: User#28 viewed their posts
+Dec 17, 2026 4:12:08 PM DBOperations.PostDAO editPost
+INFO: Post#26 edited by user#28
+Dec 17, 2026 4:12:08 PM DBOperations.PostDAO viewMyPosts
+INFO: User#28 viewed their posts
+Dec 17, 2026 4:12:14 PM Operations.Main main
+INFO: User#28 Logged out Successfully!
+Dec 17, 2026 4:55:28 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 4:55:36 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 4:55:38 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 4:56:16 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 4:56:28 PM DBOperations.PostDAO editPostByTitle
+INFO: Post#11is edited by the user#21
+Dec 17, 2026 4:56:28 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 4:57:04 PM DBOperations.PostDAO editPostByContent
+INFO: Post#11is edited by the user#21
+Dec 17, 2026 4:57:04 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 4:58:34 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 5:17:50 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 5:18:09 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 5:18:18 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 5:18:22 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 5:18:48 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 5:18:48 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 5:18:56 PM Operations.Main main
+INFO: User#29 Logged In!
+Dec 17, 2026 5:18:58 PM Operations.Main main
+INFO: User#29 Logged out Successfully!
+Dec 17, 2026 5:26:29 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 5:27:16 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 5:57:02 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 5:57:11 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 5:58:46 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 5:59:01 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 5:59:02 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 5:59:18 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 6:00:05 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 17, 2026 6:00:51 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 6:06:38 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 10:09:15 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 10:09:30 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 10:09:35 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 10:09:50 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#14 is liked by the user#21
+Dec 17, 2026 10:10:37 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#16 is liked by the user#21
+Dec 17, 2026 10:10:48 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#23 is liked by the user#21
+Dec 17, 2026 10:10:52 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#20 is liked by the user#21
+Dec 17, 2026 10:10:56 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#19 is liked by the user#21
+Dec 17, 2026 10:11:21 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#15 is liked by the user#21
+Dec 17, 2026 10:11:24 PM DBOperations.LikesSharesDAO likePost
+WARNING: Trying to like the already liked post!
+Dec 17, 2026 10:11:28 PM DBOperations.LikesSharesDAO viewLikedPosts
+INFO: Viewed liked posts
+Dec 17, 2026 10:12:03 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 10:12:06 PM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 17, 2026 10:12:17 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 17, 2026 10:13:03 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:24:44 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:24:47 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:24:54 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:25:00 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:25:07 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:25:28 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:25:34 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:25:42 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 11:25:48 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 17, 2026 11:25:59 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:26:02 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:26:05 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:26:08 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:26:11 PM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 17, 2026 11:26:16 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 11:26:19 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 11:26:29 PM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 17, 2026 11:26:29 PM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 17, 2026 11:26:35 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 11:26:37 PM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 17, 2026 11:26:37 PM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 17, 2026 11:26:41 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 17, 2026 11:26:50 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 17, 2026 11:27:12 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#27 is liked by the user#21
+Dec 17, 2026 11:27:16 PM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 17, 2026 11:27:29 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 17, 2026 11:32:36 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:32:43 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 11:32:50 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 11:37:36 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:37:52 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 11:37:52 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 11:38:11 PM DBOperations.UsersDAO addUser
+SEVERE: Database error found!
+Dec 17, 2026 11:38:11 PM DBOperations.UsersDAO applyPlan
+SEVERE: Database error found!
+Dec 17, 2026 11:39:45 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:39:49 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 11:39:54 PM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 17, 2026 11:40:02 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 11:41:37 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:41:56 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 11:41:56 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 11:42:49 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:43:20 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 11:43:20 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 11:45:22 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:45:36 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 11:45:36 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 11:45:46 PM Operations.Main main
+INFO: User#34 Logged In!
+Dec 17, 2026 11:47:18 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:47:31 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:50:16 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 17, 2026 11:51:38 PM DBOperations.UsersDAO addUser
+INFO: User added Successfully!
+Dec 17, 2026 11:51:38 PM DBOperations.UsersDAO applyPlan
+INFO: Plan is applied!
+Dec 17, 2026 11:51:40 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 17, 2026 11:52:21 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 17, 2026 11:52:30 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 11:52:36 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 17, 2026 11:52:39 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 17, 2026 11:52:44 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 11:53:06 PM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 17, 2026 11:53:06 PM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 17, 2026 11:53:11 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 17, 2026 11:53:13 PM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 17, 2026 11:53:13 PM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 17, 2026 11:54:20 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 18, 2026 9:11:47 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 9:27:01 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 9:27:04 AM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 18, 2026 9:27:15 AM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 9:27:21 AM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 9:27:57 AM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 18, 2026 9:37:12 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 9:37:21 AM Operations.Main main
+INFO: User#22 Logged In!
+Dec 18, 2026 9:38:01 AM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#22
+Dec 18, 2026 9:40:29 AM DBOperations.LikesSharesDAO likePost
+INFO: Post#13 is liked by the user#22
+Dec 18, 2026 9:40:31 AM DBOperations.LikesSharesDAO likePost
+INFO: Post#14 is liked by the user#22
+Dec 18, 2026 9:40:39 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:40:42 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:41:03 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:41:05 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:41:20 AM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#22
+Dec 18, 2026 9:41:22 AM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 9:41:27 AM DBOperations.LikesSharesDAO likePost
+INFO: Post#15 is liked by the user#22
+Dec 18, 2026 9:41:36 AM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 9:41:43 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:41:46 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:41:48 AM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 9:41:59 AM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 18, 2026 9:43:52 AM Operations.Main main
+INFO: User#22 Logged out Successfully!
+Dec 18, 2026 9:43:54 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 9:44:02 AM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 9:44:13 AM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 18, 2026 9:44:27 AM DBOperations.LikesSharesDAO likePost
+INFO: Post#25 is liked by the user#21
+Dec 18, 2026 9:45:52 AM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 18, 2026 9:45:53 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 9:46:01 AM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 18, 2026 9:46:10 AM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 18, 2026 9:46:20 AM Operations.Main main
+INFO: User#24 Logged In!
+Dec 18, 2026 9:46:24 AM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#24
+Dec 18, 2026 9:46:42 AM DBOperations.LikesSharesDAO likePost
+INFO: Post#18 is liked by the user#24
+Dec 18, 2026 9:46:44 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:46:47 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:47:21 AM Operations.Main main
+INFO: User#24 Logged out Successfully!
+Dec 18, 2026 9:47:22 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 9:47:35 AM Operations.Main main
+INFO: User#28 Logged In!
+Dec 18, 2026 9:56:41 AM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#28
+Dec 18, 2026 9:56:49 AM DBOperations.LikesSharesDAO likePost
+INFO: Post#26 is liked by the user#28
+Dec 18, 2026 9:56:59 AM DBOperations.LikesSharesDAO likePost
+INFO: Post#15 is liked by the user#28
+Dec 18, 2026 9:57:04 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:57:07 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:57:09 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:57:12 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:57:17 AM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 9:57:25 AM DBOperations.LikesSharesDAO sharePost
+INFO: Shares added
+Dec 18, 2026 9:57:29 AM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 9:57:47 AM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 9:58:02 AM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 18, 2026 9:58:28 AM Operations.Main main
+INFO: User#28 Logged out Successfully!
+Dec 18, 2026 10:15:28 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 10:31:05 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 10:42:56 AM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 18, 2026 10:43:14 AM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 18, 2026 10:43:28 AM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 10:43:36 AM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 10:43:53 AM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 18, 2026 10:43:55 AM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 10:44:54 AM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 10:44:57 AM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 18, 2026 10:44:57 AM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 18, 2026 10:45:10 AM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 10:45:12 AM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 18, 2026 10:45:12 AM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 18, 2026 10:45:32 AM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 10:45:33 AM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 18, 2026 10:45:33 AM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 18, 2026 10:45:38 AM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 18, 2026 10:45:43 AM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 10:45:51 AM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 18, 2026 10:46:00 AM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 10:46:12 AM DBOperations.PostDAO getPrivatePosts
+INFO: Viewed Private posts
+Dec 18, 2026 10:46:33 AM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 18, 2026 10:46:40 AM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 10:46:48 AM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 18, 2026 10:46:54 AM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 18, 2026 12:29:10 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 12:29:22 PM Operations.Main main
+SEVERE: Providing Invalid Credentials
+Dec 18, 2026 12:29:26 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 12:29:26 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 18, 2026 12:32:02 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 12:32:09 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 12:32:11 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 18, 2026 12:35:27 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 12:35:34 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 12:35:46 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 12:35:49 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 18, 2026 12:35:55 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 18, 2026 1:52:18 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 2:06:06 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 2:06:23 PM DBOperations.PostDAO viewPublicPosts
+INFO: Viewed all public posts
+Dec 18, 2026 2:06:34 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 2:06:48 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 18, 2026 2:07:07 PM DBOperations.LikesSharesDAO likePost
+WARNING: Trying to like the already liked post!
+Dec 18, 2026 2:07:13 PM DBOperations.LikesSharesDAO unlikePost
+INFO: Like removed Successfully
+Dec 18, 2026 2:07:17 PM DBOperations.LikesSharesDAO likePost
+INFO: Post#11 is liked by the user#21
+Dec 18, 2026 2:07:47 PM DBOperations.LikesSharesDAO followAuthor
+INFO: Started following!
+Dec 18, 2026 2:08:12 PM DBOperations.PostDAO mostLikedPosts
+INFO: Viewed Most liked posts
+Dec 18, 2026 2:08:20 PM DBOperations.PostDAO mostSharedPosts
+INFO: Viewed Most shared posts
+Dec 18, 2026 2:08:34 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 2:08:38 PM DBOperations.PostDAO checkPostPrivacy
+INFO: Checking post Privacy
+Dec 18, 2026 2:08:38 PM DBOperations.PostDAO togglePostPrivacy
+INFO: Post privacy is changed
+Dec 18, 2026 2:08:48 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 18, 2026 2:09:02 PM DBOperations.PostDAO createPosts
+INFO: Post created Successfully by user#21
+Dec 18, 2026 2:09:05 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 2:09:11 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 2:09:26 PM DBOperations.PostDAO editPostByTitle
+INFO: Post#11is edited by the user#21
+Dec 18, 2026 2:09:26 PM DBOperations.PostDAO viewMyPosts
+INFO: User#21 viewed their posts
+Dec 18, 2026 2:09:36 PM DBOperations.LikesSharesDAO viewLikedPosts
+INFO: Viewed liked posts
+Dec 18, 2026 2:09:50 PM DBOperations.PostDAO getPrivatePosts
+INFO: Viewed Private posts
+Dec 18, 2026 2:10:07 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 18, 2026 2:10:21 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 18, 2026 2:10:21 PM DBOperations.UsersDAO getPlan
+INFO: User viewing their plan!
+Dec 18, 2026 2:10:29 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 18, 2026 2:10:29 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 18, 2026 2:10:29 PM DBOperations.PostDAO viewFollowers
+INFO: Viewed their followers
+Dec 18, 2026 2:10:34 PM DBOperations.PostDAO viewFollowing
+INFO: Viewed their followers
+Dec 18, 2026 2:10:41 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
+Dec 18, 2026 2:11:06 PM Operations.Main main
+INFO: BlogSpace application started
+Dec 18, 2026 2:11:17 PM Operations.Main main
+INFO: User#21 Logged In!
+Dec 18, 2026 2:11:28 PM DBOperations.PostDAO viewAllPosts
+INFO: Listed All posts to user#21
+Dec 18, 2026 5:58:42 PM Operations.Main main
+INFO: User#21 Logged out Successfully!
